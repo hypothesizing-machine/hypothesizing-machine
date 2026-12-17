@@ -1,1 +1,1 @@
-include src/name_of_the_machine/*.yaml
+include src/hypothesizing_machine/*.yaml
